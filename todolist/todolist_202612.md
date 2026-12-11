@@ -13,6 +13,8 @@
 5. 按用户给出的 Windows 路径打开 ego(lite) 【进行中】
    - 路径：`C:\Program Files\Citro Labs\ego lite\Application`（可执行文件为 `ego.exe`）
    - 进展（2026-12-11 14:10，上海）：用户确认在 N4020001997 运行。该机器在线、空闲、已授权。向该机器派发任务被拒绝：当前会话的 Task 只能选 `same_machine` 或 `new_cloud_vm`，不能选 self-hosted worker。ego.exe 仍未在本机核验。
+6. 停止监听 PR #1 与分支 CI 【已完结】
+   - 结论（2026-12-11 14:12，上海）：用户取消了 PR 订阅和 CI 订阅。不再等待这两类事件。
 
 ## 【明细待办】
 
@@ -36,3 +38,5 @@
    - 结果：`C:\Program Files\Citro Labs\ego lite\Application` 在这台 Linux 环境不存在。对应程序是 `ego.exe`。
 10. 在 Windows 机器 N4020001997 上确认 `ego.exe` 与 `ego-browser`，并打开页面 【进行中】｜母任务：按用户给出的 Windows 路径打开 ego(lite)
     - 2026-12-11 14:10（上海）用户确认在本机运行。派发失败，任务没有落到 N4020001997。未打开页面。
+11. 停止监听 https://github.com/CarlySoh/home/pull/1 与分支 `cursor/ego-test-status-0299` 的 CI 【已完结】｜母任务：停止监听 PR #1 与分支 CI
+    - 结果：两项订阅均已由用户关闭。
