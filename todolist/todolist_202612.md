@@ -8,6 +8,8 @@
    - 结论（2026-12-11 09:59，上海）：仍无法执行。没有测试入口，没有通过/失败结果。
 3. 检查 PR #1 当前情况 【已完结】
    - 结论（2026-12-11 10:03，上海）：PR 仍打开，可合并。无评论、无 review、无 CI。描述最后一次修改在 10:01，编辑者是 cursor，正文仍是第二次核查结论。
+4. 确认能否打开并操控 ego 浏览器 【已完结】
+   - 结论（2026-12-11 14:04，上海）：不能。本机是 Linux，未安装 ego(lite) 与 `ego-browser`。ego(lite) 当前支持 macOS 和 Windows。
 
 ## 【明细待办】
 
@@ -25,3 +27,5 @@
    - 结果：仓库内无测试文件、无测试脚本，命令未运行。
 7. 查看 PR #1 描述、评论、review 与 CI 【已完结】｜母任务：检查 PR #1 当前情况
    - 结果：https://github.com/CarlySoh/home/pull/1 打开，`mergeable`，`mergeStateStatus` 为 CLEAN。评论 0，review 0，check run 0。`lastEditedAt` 为 2026-12-11 10:01（上海），`editor` 为 cursor。
+8. 核对 ego(lite) 平台支持与本机命令 【已完结】｜母任务：确认能否打开并操控 ego 浏览器
+   - 结果：无 `ego-browser` 命令，无 ego-browser skill。已安装的是 Google Chrome 156。官方文档写明 ego(lite) 运行于 macOS 和 Windows，Linux 仍在路线图中。
