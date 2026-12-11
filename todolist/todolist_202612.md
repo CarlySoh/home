@@ -10,6 +10,9 @@
    - 结论（2026-12-11 10:03，上海）：PR 仍打开，可合并。无评论、无 review、无 CI。描述最后一次修改在 10:01，编辑者是 cursor，正文仍是第二次核查结论。
 4. 确认能否打开并操控 ego 浏览器 【已完结】
    - 结论（2026-12-11 14:04，上海）：不能。本机是 Linux，未安装 ego(lite) 与 `ego-browser`。ego(lite) 当前支持 macOS 和 Windows。
+5. 按用户给出的 Windows 路径打开 ego(lite) 【进行中】
+   - 路径：`C:\Program Files\Citro Labs\ego lite\Application`（可执行文件为 `ego.exe`）
+   - 进展（2026-12-11 14:06，上海）：当前云环境是 Linux，看不到该盘符。用户 Windows 机器 N4020001997 在线且空闲。尚未在该机器上启动浏览器。
 
 ## 【明细待办】
 
@@ -29,3 +32,7 @@
    - 结果：https://github.com/CarlySoh/home/pull/1 打开，`mergeable`，`mergeStateStatus` 为 CLEAN。评论 0，review 0，check run 0。`lastEditedAt` 为 2026-12-11 10:01（上海），`editor` 为 cursor。
 8. 核对 ego(lite) 平台支持与本机命令 【已完结】｜母任务：确认能否打开并操控 ego 浏览器
    - 结果：无 `ego-browser` 命令，无 ego-browser skill。已安装的是 Google Chrome 156。官方文档写明 ego(lite) 运行于 macOS 和 Windows，Linux 仍在路线图中。
+9. 核对用户给出的安装目录是否能从当前环境访问 【已完结】｜母任务：按用户给出的 Windows 路径打开 ego(lite)
+   - 结果：`C:\Program Files\Citro Labs\ego lite\Application` 在这台 Linux 环境不存在。对应程序是 `ego.exe`。
+10. 在 Windows 机器 N4020001997 上确认 `ego.exe` 与 `ego-browser`，并打开页面 【未开始】｜母任务：按用户给出的 Windows 路径打开 ego(lite)
+    - 阻塞：等待用户确认要打开的页面。
